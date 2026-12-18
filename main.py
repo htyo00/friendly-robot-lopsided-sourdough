@@ -1,9 +1,9 @@
 """Write the robot-baker picture to /output/entry.png.
 
-One comic idea, readable at a glance: a tiny flour-dusted robot with
-its eyes squeezed shut in pride holds an enormous sourdough loaf
-overhead, one side domed and the other drooping sideways, a flour
-handprint on its belly. No text in the picture.
+One comic idea, readable at a glance: a proud flour-dusted robot,
+eyes squeezed shut and laughing, balances an enormous tilting
+sourdough loaf on one raised hand while tiptoeing for balance,
+against a simple high-contrast teal backdrop. No text in the picture.
 
 
 The picture ships in this repository as entry.jpg (a 1024x1024 JPEG,

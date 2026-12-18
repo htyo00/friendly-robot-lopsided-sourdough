@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/htyo00/friendly-robot-lopsided-sourdough/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/htyo00/friendly-robot-lopsided-sourdough/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A tiny flour-dusted kitchen robot, eyes squeezed shut with pride, holds an enormous lopsided sourdough loaf overhead — one side domed, the other drooping sideways — with a flour handprint on its belly. One 1024x1024 picture, no text, readable at a glance.
+A proud flour-dusted kitchen robot, eyes squeezed shut and laughing, balances an enormous tilting sourdough loaf on one raised hand while tiptoeing for balance, against a simple high-contrast teal backdrop. One 1024x1024 picture, no text, readable at a glance.
 
 ## Run it
 
 ```sh
 python3 main.py
-# writes /output/entry.png (1024x1024 JPEG bytes, 148330 bytes)
+# writes /output/entry.png (1024x1024 JPEG bytes, 146274 bytes)
 ```
 
 ---
